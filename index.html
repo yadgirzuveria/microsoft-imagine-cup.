@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Smart PDF Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>AI Smart PDF Assistant</h1>
+    <p>Describe what you want to do with your PDFs</p>
+
+    <input type="file" id="pdfs" multiple />
+
+    <input
+      type="text"
+      id="command"
+      placeholder="e.g. merge all pdfs or compress this pdf"
+    />
+
+    <button id="runBtn">Run AI Command</button>
+
+    <p id="status"></p>
+
+    <div class="example">
+      <strong>Examples:</strong>
+      <ul>
+        <li>merge all pdfs</li>
+        <li>merge multiple pdf files</li>
+        <li>compress this pdf</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
